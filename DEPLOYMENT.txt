@@ -1,0 +1,38 @@
+Attendance Desk Public Website Deployment
+
+To make this available from anywhere, deploy the contents of this folder to a Node.js hosting service.
+
+Folder to upload:
+outputs/attendance-shared
+
+The host must support:
+- Node.js 18 or newer
+- A public HTTPS URL
+- A persistent disk/volume for the data file
+
+Recommended simple setup:
+1. Create an account on a Node hosting service such as Render, Railway, Fly.io, DigitalOcean App Platform, or a VPS.
+2. Create a new web service from this folder.
+3. Start command:
+   npm start
+4. Add a persistent disk/volume and set this environment variable:
+   DATA_DIR=/var/data
+5. Set a strong first admin password with this environment variable:
+   DEFAULT_ADMIN_PASSWORD=your-strong-password
+6. Deploy.
+7. Open the public HTTPS URL given by the host.
+
+Important:
+- Do not use the default admin password on a public website.
+- Use HTTPS. Most app hosting services provide HTTPS automatically.
+- Use Backup regularly from Admin access.
+- If your host does not provide persistent storage, attendance data may be lost after redeploys/restarts.
+
+Default local passwords if you do not set DEFAULT_ADMIN_PASSWORD:
+Admin: admin123
+Employee 1: emp1
+Employee 2: emp2
+...
+Employee 10: emp10
+
+After deployment, admin can change all employee names and passwords from the Employees tab.

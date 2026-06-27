@@ -1,0 +1,110 @@
+{
+  "settings": {
+    "passwordSalt": "47e25e164f7c5e9ee5f42c23b5bfcb12",
+    "passwordHash": "8baa1aab31544e5f40155ea829c30dd551813026cf52a988cdf4385e45bcca5f"
+  },
+  "employees": [
+    {
+      "id": "emp_1",
+      "name": "Employee 1",
+      "role": "Manager",
+      "active": true,
+      "createdAt": "2026-06-27T17:57:27.630Z",
+      "passwordSalt": "ea66b612a85a4d30522a7705b4e0ac74",
+      "passwordHash": "7d72f281637c9329a1632ac5f96309edf145661ec26641cb520b0bd3ed9ee2f5"
+    },
+    {
+      "id": "emp_2",
+      "name": "Employee 2",
+      "role": "Team Member",
+      "active": true,
+      "createdAt": "2026-06-27T17:57:27.631Z",
+      "passwordSalt": "ae292b6652e917af4e809c14030411b3",
+      "passwordHash": "8bb871277a981a57664c07c9e92d398d5b0e80577f8edfded9a301f5d7cc6e50"
+    },
+    {
+      "id": "emp_3",
+      "name": "Employee 3",
+      "role": "Team Member",
+      "active": true,
+      "createdAt": "2026-06-27T17:57:27.631Z",
+      "passwordSalt": "a0b0faf92cb001901184d17eca8905c6",
+      "passwordHash": "d7a7c4ec69a81dc397cda59a21eae7bbf738de4b23d581162542118604400a1e"
+    },
+    {
+      "id": "emp_4",
+      "name": "Employee 4",
+      "role": "Team Member",
+      "active": true,
+      "createdAt": "2026-06-27T17:57:27.631Z",
+      "passwordSalt": "12ee73f46d4f13de1b78bf9cccef4ce5",
+      "passwordHash": "751dfb2f8cda230dd5015a6ae7a14436ef11f88f50d4aec4e6be3406d44fa4b9"
+    },
+    {
+      "id": "emp_5",
+      "name": "Employee 5",
+      "role": "Team Member",
+      "active": true,
+      "createdAt": "2026-06-27T17:57:27.631Z",
+      "passwordSalt": "794c7f7c4a55914892b15eba5151c33f",
+      "passwordHash": "c0854c709d664a669d2521838c9982bb8e99e0a8e472dc882216b9a60997f7d8"
+    },
+    {
+      "id": "emp_6",
+      "name": "Employee 6",
+      "role": "Team Member",
+      "active": true,
+      "createdAt": "2026-06-27T17:57:27.631Z",
+      "passwordSalt": "9bbd483af41d21dc9708c84f1688a1c5",
+      "passwordHash": "f49908c21673df2175b7c43ad1c1438fe59ff61223ace0cee7e77c18df875151"
+    },
+    {
+      "id": "emp_7",
+      "name": "Employee 7",
+      "role": "Team Member",
+      "active": true,
+      "createdAt": "2026-06-27T17:57:27.631Z",
+      "passwordSalt": "130141dade3401e4c7e0d9b657163433",
+      "passwordHash": "df64f6addbd72cd4ba82cf90c76d38d2d0769cc7b4ee3706afb561431d5961bf"
+    },
+    {
+      "id": "emp_8",
+      "name": "Employee 8",
+      "role": "Team Member",
+      "active": true,
+      "createdAt": "2026-06-27T17:57:27.631Z",
+      "passwordSalt": "a43fff92485798887e6d3c25615c790c",
+      "passwordHash": "8b8063da6d6bdcb7c4b66db144b9eed3b5bdffc4c7d65b5b4214e50d7a4d9789"
+    },
+    {
+      "id": "emp_9",
+      "name": "Employee 9",
+      "role": "Team Member",
+      "active": true,
+      "createdAt": "2026-06-27T17:57:27.631Z",
+      "passwordSalt": "4a8c48149fa1a7cc54f5b20e46d3c323",
+      "passwordHash": "32ab271666eedd1120e8a430b3d500082ca2d50dbb7274b5a0fe018b41f85f08"
+    },
+    {
+      "id": "emp_10",
+      "name": "Employee 10",
+      "role": "Team Member",
+      "active": true,
+      "createdAt": "2026-06-27T17:57:27.631Z",
+      "passwordSalt": "8e8513f218250710985bfa9cf076cb0b",
+      "passwordHash": "43da6fff3c402aee2a3e8b8a2101aa3e56d7084332a61e791130de68fcf9b59a"
+    }
+  ],
+  "records": [
+    {
+      "id": "rec_mqwo7haq_08a5240b",
+      "employeeId": "emp_1",
+      "date": "2026-06-27",
+      "inTime": "23:35",
+      "outTime": "23:35",
+      "note": "",
+      "createdAt": "2026-06-27T18:05:28.275Z",
+      "updatedAt": "2026-06-27T18:05:29.286Z"
+    }
+  ]
+}
